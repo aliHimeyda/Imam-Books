@@ -61,6 +61,19 @@
         "text": "text"
       }
     },
+    "quranenc_tafsir": {
+      "format": "sqlite",
+      "table": "tafsir",
+      "text_format": "html",
+      "columns": {
+        "id": "id",
+        "surah": "sura",
+        "from_ayah": "from_aya",
+        "to_ayah": "to_aya",
+        "ayah": "aya",
+        "text": "text"
+      }
+    },
     "quranenc_translation": {
       "format": "sqlite",
       "table": "translations",
@@ -127,7 +140,7 @@
       "languages": [
         "ar"
       ],
-      "version": 1,
+      "version": 2,
       "title": {
         "ar": "تفسير السعدي",
         "en": "Tafsir al-Sa'di"
@@ -138,22 +151,19 @@
       },
       "archive": {
         "path": "tafsir/ar-tafseer-al-saddi.db.zip",
-        "size": 1914747,
-        "sha256": "9861b3520c9325137fa69dad14fb9c766f217def3e5d4b4ad4c555b8c54daec7"
+        "size": 1876477,
+        "sha256": "2958ef64bb3f17771e7763c5b16730ada997c9117f71f0c797d1c13881edeb8e"
       },
       "content": {
         "file": "ar-tafseer-al-saddi.db",
-        "size": 8617984,
-        "sha256": "0527b07209a1363452bb31a51586bc4ddfbe360c33ed72fb700af2f3ce64262e",
-        "schema": "qul_tafsir"
+        "size": 8282112,
+        "sha256": "aa0ddfc9fe8d1d5501e97fe5394d5b98db904d6a7e1526078073decef11de5ea",
+        "schema": "quranenc_tafsir"
       },
       "source": {
         "name": "QuranEnc.com",
-        "url": "https://quranenc.com/ar/browse/arabic_saadi"
-      },
-      "retrieved_from": {
-        "name": "Quranic Universal Library (QUL)",
-        "url": "https://qul.tarteel.ai/resources/tafsir"
+        "url": "https://quranenc.com/ar/browse/arabic_saadi",
+        "version": "1.0.0"
       },
       "license": {
         "name": "QuranEnc terms",
