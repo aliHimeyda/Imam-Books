@@ -1,0 +1,527 @@
+{
+  "manifest_version": 1,
+  "updated_at": "2026-12-21",
+  "base_url": "https://raw.githubusercontent.com/aliHimeyda/Imam-Books/main/",
+  "categories": [
+    {
+      "id": "tafsir",
+      "title": {
+        "ar": "التفاسير",
+        "tr": "Tefsirler",
+        "en": "Tafsir"
+      }
+    },
+    {
+      "id": "translation",
+      "title": {
+        "ar": "ترجمات معاني القرآن",
+        "tr": "Mealler",
+        "en": "Translations"
+      }
+    },
+    {
+      "id": "adhkar",
+      "title": {
+        "ar": "الأذكار",
+        "tr": "Zikirler",
+        "en": "Adhkar"
+      }
+    },
+    {
+      "id": "vasf_salah",
+      "title": {
+        "ar": "صفة الصلاة",
+        "tr": "Namazın Kılınışı",
+        "en": "Description of Prayer"
+      }
+    }
+  ],
+  "schemas": {
+    "qul_tafsir": {
+      "format": "sqlite",
+      "table": "tafsir",
+      "text_format": "html",
+      "columns": {
+        "ayah_key": "ayah_key",
+        "group_ayah_key": "group_ayah_key",
+        "from_ayah": "from_ayah",
+        "to_ayah": "to_ayah",
+        "ayah_keys": "ayah_keys",
+        "text": "text"
+      }
+    },
+    "qul_translation": {
+      "format": "sqlite",
+      "table": "translation",
+      "text_format": "plain",
+      "columns": {
+        "surah": "sura",
+        "ayah": "ayah",
+        "ayah_key": "ayah_key",
+        "text": "text"
+      }
+    },
+    "quranenc_translation": {
+      "format": "sqlite",
+      "table": "translations",
+      "text_format": "plain",
+      "columns": {
+        "id": "id",
+        "surah": "sura",
+        "ayah": "aya",
+        "text": "translation",
+        "footnotes": "footnotes"
+      }
+    },
+    "adhkar_salah": {
+      "format": "json",
+      "version": 1
+    },
+    "arkan_salah": {
+      "format": "json",
+      "version": 2
+    }
+  },
+  "books": [
+    {
+      "id": "tafsir-ar-ibn-kathir",
+      "category": "tafsir",
+      "languages": [
+        "ar"
+      ],
+      "version": 1,
+      "title": {
+        "ar": "تفسير ابن كثير",
+        "en": "Tafsir Ibn Kathir"
+      },
+      "author": {
+        "ar": "ابن كثير",
+        "en": "Ibn Kathir"
+      },
+      "archive": {
+        "path": "tafsir/ar-tafsir-ibn-kathir.db.zip",
+        "size": 5767414,
+        "sha256": "f8d1c43e5252c6b80891dbc9dd2602629af3ff2e9fb1d1ef669a9eafbe680ec7"
+      },
+      "content": {
+        "file": "ar-tafsir-ibn-kathir.db",
+        "size": 27344896,
+        "sha256": "af6e8c6985f9e5defe717664babf2d2dc8028045fa51c925adf585c612a7b1e9",
+        "schema": "qul_tafsir"
+      },
+      "source": {
+        "name": "tafsir.app",
+        "url": "https://tafsir.app/"
+      },
+      "retrieved_from": {
+        "name": "Quranic Universal Library (QUL)",
+        "url": "https://qul.tarteel.ai/resources/tafsir/tafsir-ibn-kathir-arabic"
+      },
+      "license": {
+        "name": "Public domain"
+      }
+    },
+    {
+      "id": "tafsir-ar-saadi",
+      "category": "tafsir",
+      "languages": [
+        "ar"
+      ],
+      "version": 1,
+      "title": {
+        "ar": "تفسير السعدي",
+        "en": "Tafsir al-Sa'di"
+      },
+      "author": {
+        "ar": "عبد الرحمن بن ناصر السعدي",
+        "en": "Abd al-Rahman ibn Nasir al-Sa'di"
+      },
+      "archive": {
+        "path": "tafsir/ar-tafseer-al-saddi.db.zip",
+        "size": 1914747,
+        "sha256": "9861b3520c9325137fa69dad14fb9c766f217def3e5d4b4ad4c555b8c54daec7"
+      },
+      "content": {
+        "file": "ar-tafseer-al-saddi.db",
+        "size": 8617984,
+        "sha256": "0527b07209a1363452bb31a51586bc4ddfbe360c33ed72fb700af2f3ce64262e",
+        "schema": "qul_tafsir"
+      },
+      "source": {
+        "name": "QuranEnc.com",
+        "url": "https://quranenc.com/ar/browse/arabic_saadi"
+      },
+      "retrieved_from": {
+        "name": "Quranic Universal Library (QUL)",
+        "url": "https://qul.tarteel.ai/resources/tafsir"
+      },
+      "license": {
+        "name": "QuranEnc terms",
+        "url": "https://quranenc.com/en/home#transes",
+        "conditions": [
+          "attribution",
+          "include_version",
+          "no_modification",
+          "update_to_latest",
+          "no_inappropriate_ads"
+        ]
+      }
+    },
+    {
+      "id": "tafsir-ar-muyassar",
+      "category": "tafsir",
+      "languages": [
+        "ar"
+      ],
+      "version": 1,
+      "title": {
+        "ar": "التفسير الميسر",
+        "en": "Tafsir al-Muyassar"
+      },
+      "author": {
+        "ar": "نخبة من أساتذة التفسير",
+        "en": "A group of tafsir scholars"
+      },
+      "archive": {
+        "path": "tafsir/ar-tafsir-muyassar.db.zip",
+        "size": 738015,
+        "sha256": "bfe3ee8b5f64cd11213e37f765bb3e8e170897f27e1a591ea4811fcbe76e8bc0"
+      },
+      "content": {
+        "file": "ar-tafsir-muyassar.db",
+        "size": 2715648,
+        "sha256": "73a405b933a33039affe96af05bd3cc82f4967f1372dccc797a8b2408cd9b916",
+        "schema": "qul_tafsir"
+      },
+      "source": {
+        "name": "مجمع الملك فهد لطباعة المصحف الشريف",
+        "url": "https://qurancomplex.gov.sa/"
+      },
+      "retrieved_from": {
+        "name": "Quranic Universal Library (QUL)",
+        "url": "https://qul.tarteel.ai/resources/tafsir/tafsir-muyassar"
+      },
+      "license": {
+        "name": "KFGQPC Mushaf terms",
+        "url": "https://web.archive.org/web/20210227223243/https://dm.qurancomplex.gov.sa/en/copyright-2/",
+        "holder": "مجمع الملك فهد لطباعة المصحف الشريف"
+      }
+    },
+    {
+      "id": "translation-en-saheeh",
+      "category": "translation",
+      "languages": [
+        "en"
+      ],
+      "version": 1,
+      "title": {
+        "en": "English Translation - Noor International Center",
+        "ar": "الترجمة الإنجليزية - مركز نور إنترناشونال"
+      },
+      "author": {
+        "en": "Noor International Center",
+        "ar": "مركز نور إنترناشونال"
+      },
+      "archive": {
+        "path": "translation/en/english_saheeh.zip",
+        "size": 447889,
+        "sha256": "84f18525cda64051af7ba8eafde65ba9c3a894b8d35b477d5ee09d222578fc21"
+      },
+      "content": {
+        "file": "english_saheeh.sqlite",
+        "size": 1245184,
+        "sha256": "8e3feedb9b6735d60355c53aef9ebc4b86a8b995d118c0387e7e1bd93b67eddb",
+        "schema": "quranenc_translation"
+      },
+      "source": {
+        "name": "QuranEnc.com",
+        "url": "https://quranenc.com/en/browse/english_saheeh",
+        "version": "1.1.2"
+      },
+      "license": {
+        "name": "QuranEnc terms",
+        "url": "https://quranenc.com/en/home#transes",
+        "conditions": [
+          "attribution",
+          "include_version",
+          "no_modification",
+          "update_to_latest",
+          "no_inappropriate_ads"
+        ]
+      }
+    },
+    {
+      "id": "translation-en-pickthall",
+      "category": "translation",
+      "languages": [
+        "en"
+      ],
+      "version": 1,
+      "title": {
+        "en": "English Translation - M. Pickthall"
+      },
+      "author": {
+        "en": "Mohammed Marmaduke Pickthall"
+      },
+      "archive": {
+        "path": "translation/en/quran-en-pickthall-simple.db.zip",
+        "size": 370678,
+        "sha256": "d55f659165d08da7a3e08aea12675b74a8e89a3d77f3af35d31661195b399a22"
+      },
+      "content": {
+        "file": "quran-en-pickthall-simple.db",
+        "size": 974848,
+        "sha256": "89246b861a664a700c0730b688a52ad50c2e7cd1fa8ada86c3ecc9ed63b3ab1d",
+        "schema": "qul_translation"
+      },
+      "source": {
+        "name": "archive.org",
+        "url": "https://archive.org/details/englishtranslationoftheholyquranbymarmadukepickthall"
+      },
+      "retrieved_from": {
+        "name": "Quranic Universal Library (QUL)",
+        "url": "https://qul.tarteel.ai/resources/translation/english-translation-pickthall"
+      },
+      "license": {
+        "name": "Public domain"
+      }
+    },
+    {
+      "id": "translation-en-yusufali",
+      "category": "translation",
+      "languages": [
+        "en"
+      ],
+      "version": 1,
+      "title": {
+        "en": "English Translation - Abdullah Yusuf Ali"
+      },
+      "author": {
+        "en": "Abdullah Yusuf Ali"
+      },
+      "archive": {
+        "path": "translation/en/quran-en-yusufali-simple.db.zip",
+        "size": 416623,
+        "sha256": "ad4e6aa404b2fa2013d3ba65724055a915a3e3ae410b4439a655206d209e40d6"
+      },
+      "content": {
+        "file": "quran-en-yusufali-simple.db",
+        "size": 1052672,
+        "sha256": "2675bd55430745e097ddcd9aec738f968a807e85e80083d5d81463511a625997",
+        "schema": "qul_translation"
+      },
+      "source": {
+        "name": "Tanzil",
+        "url": "https://tanzil.net/trans/"
+      },
+      "retrieved_from": {
+        "name": "Quranic Universal Library (QUL)",
+        "url": "https://qul.tarteel.ai/resources/translation/abdullah-yusuf-ali"
+      },
+      "license": {
+        "name": "Public domain"
+      }
+    },
+    {
+      "id": "translation-tr-rwwad",
+      "category": "translation",
+      "languages": [
+        "tr"
+      ],
+      "version": 1,
+      "title": {
+        "tr": "Türkçe Tercüme - Rowad Tercüme Merkezi",
+        "en": "Turkish Translation - Rowwad Translation Center",
+        "ar": "الترجمة التركية - مركز رواد الترجمة"
+      },
+      "author": {
+        "tr": "Rowad Tercüme Merkezi",
+        "en": "Rowwad Translation Center",
+        "ar": "مركز رواد الترجمة"
+      },
+      "archive": {
+        "path": "translation/tr/turkish_rwwad.zip",
+        "size": 385544,
+        "sha256": "0c635cd007c080f3a0184d298357248dbb7617c1e7df9ad53de7004366c133c0"
+      },
+      "content": {
+        "file": "turkish_rwwad.sqlite",
+        "size": 1048576,
+        "sha256": "577ab9743a9cfae3235bc2393ed85cf3133c39c29bb32d16c7dc733a4d68d89e",
+        "schema": "quranenc_translation"
+      },
+      "source": {
+        "name": "QuranEnc.com",
+        "url": "https://quranenc.com/tr/browse/turkish_rwwad",
+        "version": "1.0.4"
+      },
+      "license": {
+        "name": "QuranEnc terms",
+        "url": "https://quranenc.com/en/home#transes",
+        "conditions": [
+          "attribution",
+          "include_version",
+          "no_modification",
+          "update_to_latest",
+          "no_inappropriate_ads"
+        ]
+      }
+    },
+    {
+      "id": "translation-tr-shaban",
+      "category": "translation",
+      "languages": [
+        "tr"
+      ],
+      "version": 1,
+      "title": {
+        "tr": "Türkçe Tercüme - Şaban Piriş",
+        "en": "Turkish Translation - Shaaban British",
+        "ar": "الترجمة التركية - شعبان بريتش"
+      },
+      "author": {
+        "tr": "Şaban Piriş",
+        "en": "Shaaban British",
+        "ar": "شعبان بريتش"
+      },
+      "archive": {
+        "path": "translation/tr/turkish_shaban.zip",
+        "size": 365021,
+        "sha256": "79002d7452f85c6f5bb818e2897fe04719a28cf2e7759db9697abfa2093e39d9"
+      },
+      "content": {
+        "file": "turkish_shaban.sqlite",
+        "size": 983040,
+        "sha256": "ccc54313c8001260109c95269c60e9803da1fdbf23b4cce57e79c3bf5a563576",
+        "schema": "quranenc_translation"
+      },
+      "source": {
+        "name": "QuranEnc.com",
+        "url": "https://quranenc.com/tr/browse/turkish_shaban",
+        "version": "1.1.0"
+      },
+      "license": {
+        "name": "QuranEnc terms",
+        "url": "https://quranenc.com/en/home#transes",
+        "conditions": [
+          "attribution",
+          "include_version",
+          "no_modification",
+          "update_to_latest",
+          "no_inappropriate_ads"
+        ]
+      }
+    },
+    {
+      "id": "translation-tr-shahin",
+      "category": "translation",
+      "languages": [
+        "tr"
+      ],
+      "version": 1,
+      "title": {
+        "tr": "Türkçe Tercüme - Dr. Ali Özek ve Diğer İlim İnsanları",
+        "en": "Turkish Translation - Dr. Ali Ozek and others",
+        "ar": "الترجمة التركية - د. علي أوزك وآخرون"
+      },
+      "author": {
+        "tr": "Dr. Ali Özek ve Diğer İlim İnsanları",
+        "en": "Dr. Ali Ozek and others",
+        "ar": "د. علي أوزك وآخرون"
+      },
+      "archive": {
+        "path": "translation/tr/turkish_shahin.zip",
+        "size": 402532,
+        "sha256": "5b27cb7b5da750c38ba761ea703c8946ec223c9d00532adb1da9cd7d36c2bdb9"
+      },
+      "content": {
+        "file": "turkish_shahin.sqlite",
+        "size": 1081344,
+        "sha256": "eeacea37300b52755f69888369b435c67c38e8952eb42b7d934ecf124ea2598b",
+        "schema": "quranenc_translation"
+      },
+      "source": {
+        "name": "QuranEnc.com",
+        "url": "https://quranenc.com/tr/browse/turkish_shahin",
+        "version": "1.0.1"
+      },
+      "license": {
+        "name": "QuranEnc terms",
+        "url": "https://quranenc.com/en/home#transes",
+        "conditions": [
+          "attribution",
+          "include_version",
+          "no_modification",
+          "update_to_latest",
+          "no_inappropriate_ads"
+        ]
+      }
+    },
+    {
+      "id": "adhkar-ar-salah",
+      "category": "adhkar",
+      "languages": [
+        "ar"
+      ],
+      "version": 1,
+      "title": {
+        "ar": "التنويع في أذكار الصلاة",
+        "tr": "Namaz Zikirlerinde Çeşitlilik",
+        "en": "Variety in the Remembrances of Prayer"
+      },
+      "author": {
+        "ar": "طارق بن محمد القطان"
+      },
+      "archive": {
+        "path": "adhkar/adhkar_salah.zip",
+        "size": 12323,
+        "sha256": "e5d387355134444612edb84ffc7287fa29b60841ed49c61d65de7ccc768caaaf"
+      },
+      "content": {
+        "file": "adhkar_salah.json",
+        "size": 85545,
+        "sha256": "9084f199c367f12ddfc55867be41a0e691124c078fb7bcaf88bd9882aec2f8f2",
+        "schema": "adhkar_salah"
+      },
+      "source": {
+        "name": "سلسلة العلامتين ابن باز والألباني"
+      },
+      "license": {
+        "name": "حقوق الطبعة غير محفوظة",
+        "text": {
+          "ar": "حقوق الطبعة غير محفوظة، ولكل مسلم حق الطبع لمن أراد توزيعه مجانا بشرط التنويه عن ذكر المصدر."
+        },
+        "conditions": [
+          "attribution",
+          "free_distribution_only"
+        ]
+      }
+    },
+    {
+      "id": "vasf-salah-arkan",
+      "category": "vasf_salah",
+      "languages": [
+        "ar",
+        "tr",
+        "en"
+      ],
+      "version": 1,
+      "title": {
+        "ar": "أركان الصلاة",
+        "tr": "Dört mezhebe göre namazın rükünleri",
+        "en": "The pillars of prayer according to the four schools"
+      },
+      "archive": {
+        "path": "vasf_salah/vasf_salah.zip",
+        "size": 5483,
+        "sha256": "e94be273d6331f5bce83a810ab651bd26e91f6fee45ffc5558918504814af2f9"
+      },
+      "content": {
+        "file": "vasf_salah.json",
+        "size": 32650,
+        "sha256": "2c0a73afd972b8109a9ad6d4302e3fef7a09f2eeff71caabee77ed659cadcf27",
+        "schema": "arkan_salah"
+      }
+    }
+  ]
+}
