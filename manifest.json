@@ -111,6 +111,11 @@
         "ar": "ابن كثير",
         "en": "Ibn Kathir"
       },
+      "cover": {
+        "path": "covers/tafsir-ar-ibn-kathir.webp",
+        "size": 63830,
+        "sha256": "a3e83e387a617df8c0aec9a1cf92d3c15dfa1390aafea05a173ae7429e9ab303"
+      },
       "archive": {
         "path": "tafsir/ar-tafsir-ibn-kathir.db.zip",
         "size": 5767414,
@@ -148,6 +153,11 @@
       "author": {
         "ar": "عبد الرحمن بن ناصر السعدي",
         "en": "Abd al-Rahman ibn Nasir al-Sa'di"
+      },
+      "cover": {
+        "path": "covers/tafsir-ar-saadi.webp",
+        "size": 36792,
+        "sha256": "f0450bf4814a8043fda073796e7830d64382e4bc62a674921979689f3107f022"
       },
       "archive": {
         "path": "tafsir/ar-tafseer-al-saddi.db.zip",
@@ -192,6 +202,11 @@
         "ar": "نخبة من أساتذة التفسير",
         "en": "A group of tafsir scholars"
       },
+      "cover": {
+        "path": "covers/tafsir-ar-muyassar.webp",
+        "size": 52812,
+        "sha256": "78652636b3dd199408d741ff1ce1017d60da675848845e59100e61a9db4a3f87"
+      },
       "archive": {
         "path": "tafsir/ar-tafsir-muyassar.db.zip",
         "size": 738015,
@@ -231,6 +246,11 @@
       "author": {
         "en": "Noor International Center",
         "ar": "مركز نور إنترناشونال"
+      },
+      "cover": {
+        "path": "covers/translation-en-saheeh.webp",
+        "size": 30752,
+        "sha256": "b38ac2424e19291fc5fd33092607a5f5574df46be9fe5d28a7ce620b5f11101d"
       },
       "archive": {
         "path": "translation/en/english_saheeh.zip",
@@ -273,6 +293,11 @@
       "author": {
         "en": "Mohammed Marmaduke Pickthall"
       },
+      "cover": {
+        "path": "covers/translation-en-pickthall.webp",
+        "size": 14580,
+        "sha256": "ad2b9fa47ee4cfe79710f0560241cd399f60d173d7ed06ba260bde6521199152"
+      },
       "archive": {
         "path": "translation/en/quran-en-pickthall-simple.db.zip",
         "size": 370678,
@@ -308,6 +333,11 @@
       },
       "author": {
         "en": "Abdullah Yusuf Ali"
+      },
+      "cover": {
+        "path": "covers/translation-en-yusufali.webp",
+        "size": 26238,
+        "sha256": "8c04100ebb8582e80856a45d8acc9877efcb31163ad24c5bcca06cb76e71cf2d"
       },
       "archive": {
         "path": "translation/en/quran-en-yusufali-simple.db.zip",
@@ -348,6 +378,11 @@
         "tr": "Rowad Tercüme Merkezi",
         "en": "Rowwad Translation Center",
         "ar": "مركز رواد الترجمة"
+      },
+      "cover": {
+        "path": "covers/translation-tr-rwwad.webp",
+        "size": 15218,
+        "sha256": "8eede1a2794d349dc3326e4b7fcf993025afcdba82c7999bcd4058668d3cb269"
       },
       "archive": {
         "path": "translation/tr/turkish_rwwad.zip",
@@ -394,6 +429,11 @@
         "en": "Shaaban British",
         "ar": "شعبان بريتش"
       },
+      "cover": {
+        "path": "covers/translation-tr-shaban.webp",
+        "size": 20188,
+        "sha256": "073e36c141020802e5d3853bbe53fc2f4fc232bfb36dfab104ffe0f89e414dd7"
+      },
       "archive": {
         "path": "translation/tr/turkish_shaban.zip",
         "size": 365021,
@@ -439,6 +479,11 @@
         "en": "Dr. Ali Ozek and others",
         "ar": "د. علي أوزك وآخرون"
       },
+      "cover": {
+        "path": "covers/translation-tr-shahin.webp",
+        "size": 13724,
+        "sha256": "ef4963ef142836896700187f04dd7bab3204e09826f558c3a08c6d7b22683ee4"
+      },
       "archive": {
         "path": "translation/tr/turkish_shahin.zip",
         "size": 402532,
@@ -481,6 +526,11 @@
       },
       "author": {
         "ar": "طارق بن محمد القطان"
+      },
+      "cover": {
+        "path": "covers/adhkar-ar-salah.webp",
+        "size": 23818,
+        "sha256": "0adccb9887ada5195accab7b509c31ebc85355fce76a54dba3db4693c9bcd6a4"
       },
       "archive": {
         "path": "adhkar/adhkar_salah.zip",
