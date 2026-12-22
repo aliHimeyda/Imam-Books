@@ -582,7 +582,7 @@
         "sha256": "c47d9f91f414e5e92628893879f28a63e07e599d6ce23c8cc454a50b45f65988"
       },
       "content": {
-        "file": "vasf_salah/vasf_salah.json",
+        "file": "vasf_salah.json",
         "size": 486864,
         "sha256": "7918462ad6ed8ce7e874a7b0a3da3d848e9a525d6a87bfa6289f930d6ae1d626",
         "schema": "arkan_salah"
