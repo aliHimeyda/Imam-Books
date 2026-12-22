@@ -1,0 +1,932 @@
+{
+  "version": 2,
+  "topic": "arkan_salah",
+  "title": {
+    "ar": "أركان الصلاة",
+    "tr": "Dört mezhebe göre namazın rükünleri",
+    "en": "The pillars of prayer according to the four schools"
+  },
+  "languages": [
+    "ar",
+    "tr",
+    "en"
+  ],
+  "rulings": {
+    "rukn": {
+      "ar": "ركن",
+      "tr": "Rükün",
+      "en": "Pillar (rukn)"
+    },
+    "fard": {
+      "ar": "فرض",
+      "tr": "Farz",
+      "en": "Obligatory (fard)"
+    },
+    "shart": {
+      "ar": "شرط",
+      "tr": "Şart",
+      "en": "Condition (shart)"
+    },
+    "wajib": {
+      "ar": "واجب",
+      "tr": "Vacip",
+      "en": "Necessary (wajib)"
+    },
+    "sunnah": {
+      "ar": "سنة",
+      "tr": "Sünnet",
+      "en": "Sunnah"
+    }
+  },
+  "summary": [
+    {
+      "madhhab_id": "hanafi",
+      "name": {
+        "ar": "الحنفية",
+        "tr": "Hanefî",
+        "en": "Hanafi"
+      },
+      "count": 6,
+      "book": {
+        "title_ar": "بدائع الصنائع",
+        "title_tr": "Bedâiu's-Sanâi'",
+        "title_en": "Bada'i' al-Sana'i'",
+        "author_ar": "الكاساني",
+        "author_tr": "Kâsânî",
+        "author_en": "al-Kasani",
+        "primary": true
+      }
+    },
+    {
+      "madhhab_id": "maliki",
+      "name": {
+        "ar": "المالكية",
+        "tr": "Mâlikî",
+        "en": "Maliki"
+      },
+      "count": 16,
+      "book": {
+        "title_ar": "المرشد المعين",
+        "title_tr": "el-Mürşidü'l-Muîn",
+        "title_en": "al-Murshid al-Mu'in",
+        "author_ar": "ابن عاشر",
+        "author_tr": "İbn Âşir",
+        "author_en": "Ibn 'Ashir",
+        "primary": true
+      }
+    },
+    {
+      "madhhab_id": "shafii",
+      "name": {
+        "ar": "الشافعية",
+        "tr": "Şâfiî",
+        "en": "Shafi'i"
+      },
+      "count": 13,
+      "book": {
+        "title_ar": "منهاج الطالبين",
+        "title_tr": "Minhâcü't-Tâlibîn",
+        "title_en": "Minhaj al-Talibin",
+        "author_ar": "النووي",
+        "author_tr": "Nevevî",
+        "author_en": "al-Nawawi",
+        "primary": true
+      }
+    },
+    {
+      "madhhab_id": "hanbali",
+      "name": {
+        "ar": "الحنابلة",
+        "tr": "Hanbelî",
+        "en": "Hanbali"
+      },
+      "count": 14,
+      "book": {
+        "title_ar": "زاد المستقنع",
+        "title_tr": "Zâdü'l-Müstakni'",
+        "title_en": "Zad al-Mustaqni'",
+        "author_ar": "الحجاوي",
+        "author_tr": "Haccâvî",
+        "author_en": "al-Hajjawi",
+        "primary": true
+      }
+    }
+  ],
+  "madhhabs": [
+    {
+      "id": "hanafi",
+      "order": 1,
+      "name": {
+        "ar": "الحنفية",
+        "tr": "Hanefî",
+        "en": "Hanafi"
+      },
+      "count": 6,
+      "books": [
+        {
+          "title_ar": "بدائع الصنائع",
+          "title_tr": "Bedâiu's-Sanâi'",
+          "title_en": "Bada'i' al-Sana'i'",
+          "author_ar": "الكاساني",
+          "author_tr": "Kâsânî",
+          "author_en": "al-Kasani",
+          "primary": true
+        }
+      ],
+      "arkan": [
+        {
+          "id": "hanafi-01",
+          "order": 1,
+          "ar": "القيام للقادر",
+          "tr": "Gücü yetene kıyam (ayakta durmak)",
+          "en": "Standing (qiyam), for one who is able",
+          "ar_plain": "القيام للقادر",
+          "tr_plain": "gücü yetene kıyam ayakta durmak",
+          "en_plain": "standing qiyam for one who is able"
+        },
+        {
+          "id": "hanafi-02",
+          "order": 2,
+          "ar": "القراءة من القرآن",
+          "tr": "Kur'an'dan okumak (kıraat)",
+          "en": "Recitation from the Qur'an (qira'ah)",
+          "ar_plain": "القراءه من القران",
+          "tr_plain": "kurandan okumak kıraat",
+          "en_plain": "recitation from the quran qiraah"
+        },
+        {
+          "id": "hanafi-03",
+          "order": 3,
+          "ar": "الركوع",
+          "tr": "Rükû",
+          "en": "Bowing (ruku')",
+          "ar_plain": "الركوع",
+          "tr_plain": "rüku",
+          "en_plain": "bowing ruku"
+        },
+        {
+          "id": "hanafi-04",
+          "order": 4,
+          "ar": "السجود",
+          "tr": "Secde",
+          "en": "Prostration (sujud)",
+          "ar_plain": "السجود",
+          "tr_plain": "secde",
+          "en_plain": "prostration sujud"
+        },
+        {
+          "id": "hanafi-05",
+          "order": 5,
+          "ar": "القعدة الأخيرة مقدار التشهد",
+          "tr": "Teşehhüt miktarı son oturuş (ka'de-i ahîre)",
+          "en": "The final sitting for the length of the tashahhud (al-qa'dah al-akhirah)",
+          "ar_plain": "القعده الاخيره مقدار التشهد",
+          "tr_plain": "teşehhüt miktarı son oturuş kade i ahire",
+          "en_plain": "the final sitting for the length of the tashahhud al qadah al akhirah"
+        },
+        {
+          "id": "hanafi-06",
+          "order": 6,
+          "ar": "الانتقال من ركن إلى ركن",
+          "tr": "Bir rükünden diğerine geçmek",
+          "en": "Moving from one pillar to the next",
+          "ar_plain": "الانتقال من ركن الي ركن",
+          "tr_plain": "bir rükünden diğerine geçmek",
+          "en_plain": "moving from one pillar to the next"
+        }
+      ],
+      "notes": [
+        {
+          "id": "hanafi-note-01",
+          "term_ar": "النية",
+          "term_ar_plain": "النيه",
+          "ruling": "shart",
+          "text_tr": "Şarttır.",
+          "text_en": "It is a condition (shart)."
+        },
+        {
+          "id": "hanafi-note-02",
+          "term_ar": "تكبيرة الإحرام",
+          "term_ar_plain": "تكبيره الاحرام",
+          "ruling": "shart",
+          "text_tr": "Ebû Hanîfe ve Ebû Yûsuf'a göre şarttır.",
+          "text_en": "It is a condition according to Abu Hanifa and Abu Yusuf."
+        },
+        {
+          "id": "hanafi-note-03",
+          "term_ar": "قراءة الفاتحة",
+          "term_ar_plain": "قراءه الفاتحه",
+          "ruling": "wajib",
+          "text_tr": "Özellikle Fâtiha okumak vaciptir.",
+          "text_en": "Reciting al-Fatiha specifically is wajib.",
+          "refs": [
+            "hanafi-02"
+          ]
+        },
+        {
+          "id": "hanafi-note-04",
+          "term_ar": "الطمأنينة",
+          "term_ar_plain": "الطمانينه",
+          "ruling": "wajib",
+          "text_tr": "Ebû Hanîfe ve İmam Muhammed'e göre vaciptir.",
+          "text_en": "It is wajib according to Abu Hanifa and Imam Muhammad."
+        },
+        {
+          "id": "hanafi-note-05",
+          "term_ar": "الخروج من الصلاة بصنع المصلي",
+          "term_ar_plain": "الخروج من الصلاه بصنع المصلي",
+          "ruling": "fard",
+          "text_tr": "Ebû Hanîfe'ye göre farzdır, diğer iki imam bu konuda farklı düşünmektedir.",
+          "text_en": "It is fard according to Abu Hanifa; the other two imams hold a different view."
+        }
+      ],
+      "remarks": [
+        {
+          "tr": "Kâsânî altıncı rükün olarak açıkça bir rükünden diğerine geçmeyi saymaktadır.",
+          "en": "Al-Kasani explicitly counts moving from one pillar to the next as the sixth pillar.",
+          "refs": [
+            "hanafi-06"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "بدائع الصنائع، فصل أركان الصلاة، الجزء 1"
+        }
+      ]
+    },
+    {
+      "id": "maliki",
+      "order": 2,
+      "name": {
+        "ar": "المالكية",
+        "tr": "Mâlikî",
+        "en": "Maliki"
+      },
+      "count": 16,
+      "books": [
+        {
+          "title_ar": "المرشد المعين",
+          "title_tr": "el-Mürşidü'l-Muîn",
+          "title_en": "al-Murshid al-Mu'in",
+          "author_ar": "ابن عاشر",
+          "author_tr": "İbn Âşir",
+          "author_en": "Ibn 'Ashir",
+          "primary": true
+        }
+      ],
+      "arkan": [
+        {
+          "id": "maliki-01",
+          "order": 1,
+          "ar": "نية الصلاة المعينة",
+          "tr": "Belirli namaza niyet",
+          "en": "Intention for the specific prayer",
+          "ar_plain": "نيه الصلاه المعينه",
+          "tr_plain": "belirli namaza niyet",
+          "en_plain": "intention for the specific prayer"
+        },
+        {
+          "id": "maliki-02",
+          "order": 2,
+          "ar": "تكبيرة الإحرام",
+          "tr": "İftitah tekbiri",
+          "en": "The opening takbir (takbirat al-ihram)",
+          "ar_plain": "تكبيره الاحرام",
+          "tr_plain": "iftitah tekbiri",
+          "en_plain": "the opening takbir takbirat al ihram"
+        },
+        {
+          "id": "maliki-03",
+          "order": 3,
+          "ar": "القيام لتكبيرة الإحرام",
+          "tr": "İftitah tekbiri için ayakta durmak",
+          "en": "Standing for the opening takbir",
+          "ar_plain": "القيام لتكبيره الاحرام",
+          "tr_plain": "iftitah tekbiri için ayakta durmak",
+          "en_plain": "standing for the opening takbir"
+        },
+        {
+          "id": "maliki-04",
+          "order": 4,
+          "ar": "قراءة الفاتحة للإمام والمنفرد",
+          "tr": "İmam ve tek başına kılan için Fâtiha okumak",
+          "en": "Reciting al-Fatiha, for the imam and the one praying alone",
+          "ar_plain": "قراءه الفاتحه للامام والمنفرد",
+          "tr_plain": "imam ve tek başına kılan için fatiha okumak",
+          "en_plain": "reciting al fatiha for the imam and the one praying alone"
+        },
+        {
+          "id": "maliki-05",
+          "order": 5,
+          "ar": "القيام لقراءة الفاتحة",
+          "tr": "Fâtiha okumak için ayakta durmak",
+          "en": "Standing for the recitation of al-Fatiha",
+          "ar_plain": "القيام لقراءه الفاتحه",
+          "tr_plain": "fatiha okumak için ayakta durmak",
+          "en_plain": "standing for the recitation of al fatiha"
+        },
+        {
+          "id": "maliki-06",
+          "order": 6,
+          "ar": "الركوع",
+          "tr": "Rükû",
+          "en": "Bowing (ruku')",
+          "ar_plain": "الركوع",
+          "tr_plain": "rüku",
+          "en_plain": "bowing ruku"
+        },
+        {
+          "id": "maliki-07",
+          "order": 7,
+          "ar": "الرفع من الركوع",
+          "tr": "Rükûdan doğrulmak",
+          "en": "Rising from bowing",
+          "ar_plain": "الرفع من الركوع",
+          "tr_plain": "rükudan doğrulmak",
+          "en_plain": "rising from bowing"
+        },
+        {
+          "id": "maliki-08",
+          "order": 8,
+          "ar": "السجود على الجبهة",
+          "tr": "Alın üzerine secde",
+          "en": "Prostrating on the forehead",
+          "ar_plain": "السجود علي الجبهه",
+          "tr_plain": "alın üzerine secde",
+          "en_plain": "prostrating on the forehead"
+        },
+        {
+          "id": "maliki-09",
+          "order": 9,
+          "ar": "الرفع من السجود والجلوس بين السجدتين",
+          "tr": "Secdeden kalkmak ve iki secde arasında oturmak",
+          "en": "Rising from prostration and sitting between the two prostrations",
+          "ar_plain": "الرفع من السجود والجلوس بين السجدتين",
+          "tr_plain": "secdeden kalkmak ve iki secde arasında oturmak",
+          "en_plain": "rising from prostration and sitting between the two prostrations"
+        },
+        {
+          "id": "maliki-10",
+          "order": 10,
+          "ar": "السلام",
+          "tr": "Selam",
+          "en": "The salam",
+          "ar_plain": "السلام",
+          "tr_plain": "selam",
+          "en_plain": "the salam"
+        },
+        {
+          "id": "maliki-11",
+          "order": 11,
+          "ar": "الجلوس للسلام",
+          "tr": "Selam için oturmak",
+          "en": "Sitting for the salam",
+          "ar_plain": "الجلوس للسلام",
+          "tr_plain": "selam için oturmak",
+          "en_plain": "sitting for the salam"
+        },
+        {
+          "id": "maliki-12",
+          "order": 12,
+          "ar": "الاعتدال",
+          "tr": "İ'tidâl (dik durmak)",
+          "en": "Being upright (i'tidal)",
+          "ar_plain": "الاعتدال",
+          "tr_plain": "itidal dik durmak",
+          "en_plain": "being upright itidal"
+        },
+        {
+          "id": "maliki-13",
+          "order": 13,
+          "ar": "الطمأنينة",
+          "tr": "Tumânîne (azaların sükûnete ermesi)",
+          "en": "Stillness (tuma'ninah), the limbs coming to rest",
+          "ar_plain": "الطمانينه",
+          "tr_plain": "tumanine azaların sükunete ermesi",
+          "en_plain": "stillness tumaninah the limbs coming to rest"
+        },
+        {
+          "id": "maliki-14",
+          "order": 14,
+          "ar": "ترتيب الفرائض",
+          "tr": "Farzlar arasında sıraya uymak",
+          "en": "Observing the order of the obligatory acts",
+          "ar_plain": "ترتيب الفرائض",
+          "tr_plain": "farzlar arasında sıraya uymak",
+          "en_plain": "observing the order of the obligatory acts"
+        },
+        {
+          "id": "maliki-15",
+          "order": 15,
+          "ar": "متابعة المأموم لإمامه في الإحرام والسلام",
+          "tr": "Cemaatin iftitah tekbiri ve selamda imama uyması",
+          "en": "The follower following the imam in the opening takbir and the salam",
+          "ar_plain": "متابعه الماموم لامامه في الاحرام والسلام",
+          "tr_plain": "cemaatin iftitah tekbiri ve selamda imama uyması",
+          "en_plain": "the follower following the imam in the opening takbir and the salam",
+          "jamaah_only": true
+        },
+        {
+          "id": "maliki-16",
+          "order": 16,
+          "ar": "نية الاقتداء للمأموم ونية الإمامة في حالات مخصوصة",
+          "tr": "Cemaatin imama uyma niyeti ve belirli durumlarda imamlık niyeti",
+          "en": "The follower's intention to follow the imam, and the imam's intention to lead in specific cases",
+          "ar_plain": "نيه الاقتداء للماموم ونيه الامامه في حالات مخصوصه",
+          "tr_plain": "cemaatin imama uyma niyeti ve belirli durumlarda imamlık niyeti",
+          "en_plain": "the followers intention to follow the imam and the imams intention to lead in specific cases",
+          "jamaah_only": true
+        }
+      ],
+      "notes": [
+        {
+          "id": "maliki-note-01",
+          "term_ar": "التشهد الأخير",
+          "term_ar_plain": "التشهد الاخير",
+          "ruling": "sunnah",
+          "text_tr": "Sünnettir.",
+          "text_en": "It is sunnah."
+        },
+        {
+          "id": "maliki-note-02",
+          "term_ar": "الصلاة على النبي ﷺ",
+          "term_ar_plain": "الصلاه علي النبي",
+          "ruling": "sunnah",
+          "text_tr": "Sünnettir.",
+          "text_en": "It is sunnah."
+        }
+      ],
+      "remarks": [
+        {
+          "tr": "Son iki madde (15 ve 16) cemaatle namaza ilişkin hükümlerdir.",
+          "en": "The last two items (15 and 16) are rulings specific to congregational prayer.",
+          "refs": [
+            "maliki-15",
+            "maliki-16"
+          ]
+        }
+      ],
+      "count_variants": [
+        {
+          "count": 14,
+          "source_tr": "Bazı kaynaklar",
+          "source_en": "Some sources"
+        },
+        {
+          "count": 15,
+          "source_tr": "Derdîr'in eseri",
+          "source_en": "The work of al-Dardir"
+        },
+        {
+          "count": 16,
+          "source_tr": "İbn Âşir'in eseri",
+          "source_en": "The work of Ibn 'Ashir",
+          "is_primary": true
+        }
+      ],
+      "sources": [
+        {
+          "label": "islamweb.net",
+          "url": "https://www.islamweb.net"
+        }
+      ]
+    },
+    {
+      "id": "shafii",
+      "order": 3,
+      "name": {
+        "ar": "الشافعية",
+        "tr": "Şâfiî",
+        "en": "Shafi'i"
+      },
+      "count": 13,
+      "books": [
+        {
+          "title_ar": "منهاج الطالبين",
+          "title_tr": "Minhâcü't-Tâlibîn",
+          "title_en": "Minhaj al-Talibin",
+          "author_ar": "النووي",
+          "author_tr": "Nevevî",
+          "author_en": "al-Nawawi",
+          "primary": true
+        }
+      ],
+      "arkan": [
+        {
+          "id": "shafii-01",
+          "order": 1,
+          "ar": "النية",
+          "tr": "Niyet",
+          "en": "Intention (niyyah)",
+          "ar_plain": "النيه",
+          "tr_plain": "niyet",
+          "en_plain": "intention niyyah"
+        },
+        {
+          "id": "shafii-02",
+          "order": 2,
+          "ar": "تكبيرة الإحرام",
+          "tr": "İftitah tekbiri",
+          "en": "The opening takbir (takbirat al-ihram)",
+          "ar_plain": "تكبيره الاحرام",
+          "tr_plain": "iftitah tekbiri",
+          "en_plain": "the opening takbir takbirat al ihram"
+        },
+        {
+          "id": "shafii-03",
+          "order": 3,
+          "ar": "القيام في الفرض للقادر",
+          "tr": "Farz namazda gücü yetene kıyam",
+          "en": "Standing in obligatory prayers, for one who is able",
+          "ar_plain": "القيام في الفرض للقادر",
+          "tr_plain": "farz namazda gücü yetene kıyam",
+          "en_plain": "standing in obligatory prayers for one who is able"
+        },
+        {
+          "id": "shafii-04",
+          "order": 4,
+          "ar": "قراءة الفاتحة مع البسملة",
+          "tr": "Besmele ile birlikte Fâtiha okumak",
+          "en": "Reciting al-Fatiha, including the basmalah",
+          "ar_plain": "قراءه الفاتحه مع البسمله",
+          "tr_plain": "besmele ile birlikte fatiha okumak",
+          "en_plain": "reciting al fatiha including the basmalah"
+        },
+        {
+          "id": "shafii-05",
+          "order": 5,
+          "ar": "الركوع مع الطمأنينة",
+          "tr": "Tumânîne ile rükû",
+          "en": "Bowing with stillness",
+          "ar_plain": "الركوع مع الطمانينه",
+          "tr_plain": "tumanine ile rüku",
+          "en_plain": "bowing with stillness"
+        },
+        {
+          "id": "shafii-06",
+          "order": 6,
+          "ar": "الاعتدال بعد الركوع مع الطمأنينة",
+          "tr": "Rükûdan sonra tumânîne ile i'tidâl",
+          "en": "Standing upright after bowing, with stillness",
+          "ar_plain": "الاعتدال بعد الركوع مع الطمانينه",
+          "tr_plain": "rükudan sonra tumanine ile itidal",
+          "en_plain": "standing upright after bowing with stillness"
+        },
+        {
+          "id": "shafii-07",
+          "order": 7,
+          "ar": "السجود مرتين مع الطمأنينة",
+          "tr": "Tumânîne ile iki kez secde",
+          "en": "Prostrating twice, with stillness",
+          "ar_plain": "السجود مرتين مع الطمانينه",
+          "tr_plain": "tumanine ile iki kez secde",
+          "en_plain": "prostrating twice with stillness"
+        },
+        {
+          "id": "shafii-08",
+          "order": 8,
+          "ar": "الجلوس بين السجدتين مع الطمأنينة",
+          "tr": "İki secde arasında tumânîne ile oturmak",
+          "en": "Sitting between the two prostrations, with stillness",
+          "ar_plain": "الجلوس بين السجدتين مع الطمانينه",
+          "tr_plain": "iki secde arasında tumanine ile oturmak",
+          "en_plain": "sitting between the two prostrations with stillness"
+        },
+        {
+          "id": "shafii-09",
+          "order": 9,
+          "ar": "التشهد الأخير",
+          "tr": "Son teşehhüt",
+          "en": "The final tashahhud",
+          "ar_plain": "التشهد الاخير",
+          "tr_plain": "son teşehhüt",
+          "en_plain": "the final tashahhud"
+        },
+        {
+          "id": "shafii-10",
+          "order": 10,
+          "ar": "الجلوس للتشهد الأخير",
+          "tr": "Son teşehhüt için oturmak",
+          "en": "Sitting for the final tashahhud",
+          "ar_plain": "الجلوس للتشهد الاخير",
+          "tr_plain": "son teşehhüt için oturmak",
+          "en_plain": "sitting for the final tashahhud"
+        },
+        {
+          "id": "shafii-11",
+          "order": 11,
+          "ar": "الصلاة على النبي ﷺ في التشهد الأخير",
+          "tr": "Son teşehhütte Hz. Peygamber'e ﷺ salavat",
+          "en": "Sending blessings upon the Prophet ﷺ in the final tashahhud",
+          "ar_plain": "الصلاه علي النبي في التشهد الاخير",
+          "tr_plain": "son teşehhütte hz peygambere salavat",
+          "en_plain": "sending blessings upon the prophet in the final tashahhud"
+        },
+        {
+          "id": "shafii-12",
+          "order": 12,
+          "ar": "التسليمة الأولى",
+          "tr": "İlk selam",
+          "en": "The first salam",
+          "ar_plain": "التسليمه الاولي",
+          "tr_plain": "ilk selam",
+          "en_plain": "the first salam"
+        },
+        {
+          "id": "shafii-13",
+          "order": 13,
+          "ar": "ترتيب الأركان",
+          "tr": "Rükünler arasında sıraya uymak",
+          "en": "Observing the order of the pillars",
+          "ar_plain": "ترتيب الاركان",
+          "tr_plain": "rükünler arasında sıraya uymak",
+          "en_plain": "observing the order of the pillars"
+        }
+      ],
+      "notes": [],
+      "count_variants": [
+        {
+          "count": 13,
+          "source_tr": "Nevevî, Minhâcü't-Tâlibîn",
+          "source_en": "al-Nawawi, Minhaj al-Talibin",
+          "is_primary": true
+        },
+        {
+          "count": 17,
+          "source_tr": "Bazı kaynaklar",
+          "source_en": "Some sources",
+          "reason_tr": "Aşağıdaki dört yerde الطمأنينة ayrı birer rükün olarak sayılmaktadır. Dolayısıyla 13 + 4 = 17.",
+          "reason_en": "In the following four places, stillness (al-tuma'ninah) is counted as a separate pillar each, giving 13 + 4 = 17.",
+          "added_ar": [
+            "الطمأنينة في الركوع",
+            "الطمأنينة في الاعتدال",
+            "الطمأنينة في السجود",
+            "الطمأنينة في الجلوس بين السجدتين"
+          ],
+          "added_tr": [
+            "Rükûda tumânîne",
+            "İ'tidâlde tumânîne",
+            "Secdede tumânîne",
+            "İki secde arasındaki oturuşta tumânîne"
+          ],
+          "added_en": [
+            "Stillness in bowing",
+            "Stillness in standing upright after bowing",
+            "Stillness in prostration",
+            "Stillness in sitting between the two prostrations"
+          ],
+          "refs": [
+            "shafii-05",
+            "shafii-06",
+            "shafii-07",
+            "shafii-08"
+          ]
+        },
+        {
+          "count": 18,
+          "source_tr": "Bazı kaynaklar",
+          "source_en": "Some sources",
+          "reason_tr": "18 olarak sayanlar ayrıca نية الخروج من الصلاة maddesini eklemektedir. Ancak Şâfiî mezhebinde daha sahih kabul edilen görüşe göre bu niyet zorunlu değildir.",
+          "reason_en": "Those who count 18 also add the intention to exit the prayer. However, according to the more correct view in the Shafi'i school, this intention is not required.",
+          "added_ar": [
+            "نية الخروج من الصلاة"
+          ],
+          "added_tr": [
+            "Namazdan çıkmaya niyet"
+          ],
+          "added_en": [
+            "The intention to exit the prayer"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "islamweb.net",
+          "url": "https://www.islamweb.net"
+        }
+      ]
+    },
+    {
+      "id": "hanbali",
+      "order": 4,
+      "name": {
+        "ar": "الحنابلة",
+        "tr": "Hanbelî",
+        "en": "Hanbali"
+      },
+      "count": 14,
+      "books": [
+        {
+          "title_ar": "زاد المستقنع",
+          "title_tr": "Zâdü'l-Müstakni'",
+          "title_en": "Zad al-Mustaqni'",
+          "author_ar": "الحجاوي",
+          "author_tr": "Haccâvî",
+          "author_en": "al-Hajjawi",
+          "primary": true
+        },
+        {
+          "title_ar": "كشاف القناع",
+          "title_tr": "Keşşâfü'l-Kınâ'",
+          "title_en": "Kashshaf al-Qina'",
+          "author_ar": "البهوتي",
+          "author_tr": "Behûtî",
+          "author_en": "al-Buhuti",
+          "primary": false
+        }
+      ],
+      "arkan": [
+        {
+          "id": "hanbali-01",
+          "order": 1,
+          "ar": "القيام في الفرض للقادر",
+          "tr": "Farz namazda gücü yetene kıyam",
+          "en": "Standing in obligatory prayers, for one who is able",
+          "ar_plain": "القيام في الفرض للقادر",
+          "tr_plain": "farz namazda gücü yetene kıyam",
+          "en_plain": "standing in obligatory prayers for one who is able"
+        },
+        {
+          "id": "hanbali-02",
+          "order": 2,
+          "ar": "تكبيرة الإحرام",
+          "tr": "İftitah tekbiri",
+          "en": "The opening takbir (takbirat al-ihram)",
+          "ar_plain": "تكبيره الاحرام",
+          "tr_plain": "iftitah tekbiri",
+          "en_plain": "the opening takbir takbirat al ihram"
+        },
+        {
+          "id": "hanbali-03",
+          "order": 3,
+          "ar": "قراءة الفاتحة",
+          "tr": "Fâtiha okumak",
+          "en": "Reciting al-Fatiha",
+          "ar_plain": "قراءه الفاتحه",
+          "tr_plain": "fatiha okumak",
+          "en_plain": "reciting al fatiha"
+        },
+        {
+          "id": "hanbali-04",
+          "order": 4,
+          "ar": "الركوع",
+          "tr": "Rükû",
+          "en": "Bowing (ruku')",
+          "ar_plain": "الركوع",
+          "tr_plain": "rüku",
+          "en_plain": "bowing ruku"
+        },
+        {
+          "id": "hanbali-05",
+          "order": 5,
+          "ar": "الاعتدال بعد الركوع ويشمل الرفع منه",
+          "tr": "Rükûdan sonra i'tidâl (rükûdan doğrulmayı da kapsar)",
+          "en": "Standing upright after bowing (including rising from it)",
+          "ar_plain": "الاعتدال بعد الركوع ويشمل الرفع منه",
+          "tr_plain": "rükudan sonra itidal rükudan doğrulmayı da kapsar",
+          "en_plain": "standing upright after bowing including rising from it"
+        },
+        {
+          "id": "hanbali-06",
+          "order": 6,
+          "ar": "السجود على الأعضاء السبعة",
+          "tr": "Yedi aza üzerine secde",
+          "en": "Prostrating on the seven body parts",
+          "ar_plain": "السجود علي الاعضاء السبعه",
+          "tr_plain": "yedi aza üzerine secde",
+          "en_plain": "prostrating on the seven body parts"
+        },
+        {
+          "id": "hanbali-07",
+          "order": 7,
+          "ar": "الرفع من السجود",
+          "tr": "Secdeden kalkmak",
+          "en": "Rising from prostration",
+          "ar_plain": "الرفع من السجود",
+          "tr_plain": "secdeden kalkmak",
+          "en_plain": "rising from prostration"
+        },
+        {
+          "id": "hanbali-08",
+          "order": 8,
+          "ar": "الجلوس بين السجدتين",
+          "tr": "İki secde arasında oturmak",
+          "en": "Sitting between the two prostrations",
+          "ar_plain": "الجلوس بين السجدتين",
+          "tr_plain": "iki secde arasında oturmak",
+          "en_plain": "sitting between the two prostrations"
+        },
+        {
+          "id": "hanbali-09",
+          "order": 9,
+          "ar": "الطمأنينة في الأركان الفعلية",
+          "tr": "Fiilî rükünlerde tumânîne",
+          "en": "Stillness in the physical pillars",
+          "ar_plain": "الطمانينه في الاركان الفعليه",
+          "tr_plain": "fiili rükünlerde tumanine",
+          "en_plain": "stillness in the physical pillars"
+        },
+        {
+          "id": "hanbali-10",
+          "order": 10,
+          "ar": "التشهد الأخير",
+          "tr": "Son teşehhüt",
+          "en": "The final tashahhud",
+          "ar_plain": "التشهد الاخير",
+          "tr_plain": "son teşehhüt",
+          "en_plain": "the final tashahhud"
+        },
+        {
+          "id": "hanbali-11",
+          "order": 11,
+          "ar": "الجلوس للتشهد الأخير والتسليم",
+          "tr": "Son teşehhüt ve selam için oturmak",
+          "en": "Sitting for the final tashahhud and the salam",
+          "ar_plain": "الجلوس للتشهد الاخير والتسليم",
+          "tr_plain": "son teşehhüt ve selam için oturmak",
+          "en_plain": "sitting for the final tashahhud and the salam"
+        },
+        {
+          "id": "hanbali-12",
+          "order": 12,
+          "ar": "الصلاة على النبي ﷺ في التشهد الأخير",
+          "tr": "Son teşehhütte Hz. Peygamber'e ﷺ salavat",
+          "en": "Sending blessings upon the Prophet ﷺ in the final tashahhud",
+          "ar_plain": "الصلاه علي النبي في التشهد الاخير",
+          "tr_plain": "son teşehhütte hz peygambere salavat",
+          "en_plain": "sending blessings upon the prophet in the final tashahhud"
+        },
+        {
+          "id": "hanbali-13",
+          "order": 13,
+          "ar": "ترتيب الأركان",
+          "tr": "Rükünler arasında sıraya uymak",
+          "en": "Observing the order of the pillars",
+          "ar_plain": "ترتيب الاركان",
+          "tr_plain": "rükünler arasında sıraya uymak",
+          "en_plain": "observing the order of the pillars"
+        },
+        {
+          "id": "hanbali-14",
+          "order": 14,
+          "ar": "التسليمتان",
+          "tr": "İki selam",
+          "en": "The two salams",
+          "ar_plain": "التسليمتان",
+          "tr_plain": "iki selam",
+          "en_plain": "the two salams"
+        }
+      ],
+      "notes": [
+        {
+          "id": "hanbali-note-01",
+          "term_ar": "النية",
+          "term_ar_plain": "النيه",
+          "ruling": "shart",
+          "text_tr": "Şarttır.",
+          "text_en": "It is a condition (shart)."
+        },
+        {
+          "id": "hanbali-note-02",
+          "term_ar": "الطمأنينة",
+          "term_ar_plain": "الطمانينه",
+          "ruling": "rukn",
+          "text_tr": "Rükündür.",
+          "text_en": "It is a pillar (rukn).",
+          "refs": [
+            "hanbali-09"
+          ]
+        },
+        {
+          "id": "hanbali-note-03",
+          "term_ar": "التسليمتان",
+          "term_ar_plain": "التسليمتان",
+          "ruling": "rukn",
+          "text_tr": "Farz namazlarda iki selam da rükündür.",
+          "text_en": "In obligatory prayers, both salams are pillars.",
+          "refs": [
+            "hanbali-14"
+          ]
+        },
+        {
+          "id": "hanbali-note-04",
+          "term_ar": "الصلاة على النبي ﷺ",
+          "term_ar_plain": "الصلاه علي النبي",
+          "ruling": "rukn",
+          "text_tr": "Son teşehhütte rükündür.",
+          "text_en": "It is a pillar in the final tashahhud.",
+          "refs": [
+            "hanbali-12"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "islamweb.net",
+          "url": "https://www.islamweb.net"
+        }
+      ]
+    }
+  ]
+}

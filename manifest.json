@@ -571,6 +571,11 @@
         "tr": "Dört mezhebe göre namazın rükünleri",
         "en": "The pillars of prayer according to the four schools"
       },
+      "cover": {
+        "path": "covers/vasf-salah-arkan.webp",
+        "size": 7314,
+        "sha256": "a0797e6900cb5027499e5f83aa69f781b592035d1fb6c6eefd4044f2728f4fe0"
+      },
       "archive": {
         "path": "vasf_salah/vasf_salah.zip",
         "size": 5483,
